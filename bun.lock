@@ -20,7 +20,7 @@
         "oxfmt": "0.82.0",
         "oxlint": "1.97.0",
         "oxlint-tsgolint": "7.0.2009",
-        "playwright": "1.64.1",
+        "playwright": "1.65.2",
         "sharp": "0.34.5",
       },
     },
@@ -1084,7 +1084,7 @@
       "devDependencies": {
         "@nzyme/ioc-testing": "workspace:*",
         "@nzyme/tsconfig": "workspace:*",
-        "playwright": "1.64.1",
+        "playwright": "1.65.2",
       },
     },
     "packages/desktop": {
@@ -1098,7 +1098,7 @@
       "dependencies": {
         "@piko/common": "workspace:*",
         "@piko/ui": "workspace:*",
-        "@playwright/test": "1.64.1",
+        "@playwright/test": "1.65.2",
       },
       "devDependencies": {
         "@nzyme/tsconfig": "workspace:*",
@@ -1172,7 +1172,7 @@
         "vue-router": "^5.6.1",
       },
       "devDependencies": {
-        "@playwright/test": "1.64.1",
+        "@playwright/test": "1.65.2",
         "@storybook/addon-a11y": "10.6.2",
         "@storybook/addon-docs": "10.6.2",
         "@storybook/addon-vitest": "10.6.2",
@@ -1182,7 +1182,7 @@
         "@vitest/browser": "^4.1.12",
         "@vitest/browser-playwright": "^4.1.12",
         "@vue/tsconfig": "0.9.1",
-        "playwright": "1.64.1",
+        "playwright": "1.65.2",
         "sass": "1.108.2",
         "storybook": "10.6.2",
         "typescript": "6.0.3",
@@ -1197,8 +1197,8 @@
   },
   "overrides": {
     "@types/bun": "1.4.4",
-    "playwright": "1.64.1",
-    "playwright-core": "1.64.1",
+    "playwright": "1.65.2",
+    "playwright-core": "1.65.2",
     "rollup": "4.62.2",
     "vue": "3.5.47",
     "vue-router": "5.6.1",
@@ -2314,7 +2314,7 @@
 
     "@piko/ui": ["@piko/ui@workspace:packages/ui"],
 
-    "@playwright/test": ["@playwright/test@1.64.1", "", { "dependencies": { "playwright": "1.64.1" }, "bin": { "playwright": "cli.js" } }, "sha512-IaYGml/nSOiZWROfPtuIL7neuu9qDOZ3TNvNljUIrhDMxiGTgPjzj/g9p9RxpS2tSepPDRY+UwAaEeiKtUvIAg=="],
+    "@playwright/test": ["@playwright/test@1.65.2", "", { "dependencies": { "playwright": "1.65.2" }, "bin": { "playwright": "cli.js" } }, "sha512-YCNiTHPXCL7V3SOXfjAW27WcmwhqtInvsSbz8by1nRKZ7n6/GGgZfXtEx2ALLs+yUpiMptPFCT9V4HskTVw8Tg=="],
 
     "@pnpm/config.env-replace": ["@pnpm/config.env-replace@1.1.0", "", {}, "sha512-htyl8TWnKL7K/ESFa1oW2UB5lVDxuF5DpM7tBi6Hu2LNL3mWkIzNLG6N4zoCUP1lCKNxWy/3iu8mS8MvToGd6w=="],
 
@@ -4034,9 +4034,9 @@
 
     "pkg-types": ["pkg-types@2.4.0", "", { "dependencies": { "confbox": "^0.3.1", "exsolve": "^1.1.3", "pathe": "^2.0.3" } }, "sha512-07Fys7iVx0X6TcviMOgogM1Lk33ZyqOezMnU79S+kffWqwolG/5W9V8EgQSeYCIfFTYVgssRbnH630Oa2+soBA=="],
 
-    "playwright": ["playwright@1.64.1", "", { "dependencies": { "playwright-core": "1.64.1" }, "bin": { "playwright": "cli.js" } }, "sha512-HCrVhHr5QQuwYoswEUGTb7gGp522yflbv/ST8nF4sFWGuLjQCt17Q/EubpGGSNKYn1tsTCPZxqHhHCfVURu7UA=="],
+    "playwright": ["playwright@1.65.2", "", { "dependencies": { "playwright-core": "1.65.2" }, "bin": { "playwright": "cli.js" } }, "sha512-Bfg9lfUnqknFzjWrvz2GMckl656TWYwDHiR+T8MQK1V+Sp1D+ODuxpcsnMQ31BYH+LBiKs6kXRMInesqO8F41w=="],
 
-    "playwright-core": ["playwright-core@1.64.1", "", { "bin": { "playwright-core": "cli.js" } }, "sha512-BC4s8y6SEVA6Q1rSxZTto8hI1KUI3xXlHGZgvGqP4IqPdI/a6FX9H29IDNz7vKo9l21b6LfYosScPL6M3xxyDQ=="],
+    "playwright-core": ["playwright-core@1.65.2", "", { "bin": { "playwright-core": "cli.js" } }, "sha512-aHu9F46Mx5ha9iiB+VLZMUUtex3PBw4am9MHptc0IXaJhz++6YXsH96eEyThwCwMkIUiB8TdZcwXqnb3xKDzmA=="],
 
     "please-upgrade-node": ["please-upgrade-node@3.2.0", "", { "dependencies": { "semver-compare": "^1.0.0" } }, "sha512-gQR3WpIgNIKwBMVLkpMUeR3e1/E1y42bqDQZfql+kDeXd8COYfM8PQA4X6y7a8u9Ua9FHmsrrmirW2vHs45hWg=="],
 

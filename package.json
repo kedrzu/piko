@@ -54,13 +54,13 @@
         "oxfmt": "0.82.0",
         "oxlint": "1.97.0",
         "oxlint-tsgolint": "7.0.2009",
-        "playwright": "1.64.1",
+        "playwright": "1.65.2",
         "sharp": "0.34.5"
     },
     "overrides": {
         "@types/bun": "1.4.4",
-        "playwright": "1.64.1",
-        "playwright-core": "1.64.1",
+        "playwright": "1.65.2",
+        "playwright-core": "1.65.2",
         "rollup": "4.62.2",
         "vue": "3.5.47",
         "vue-router": "5.6.1"
