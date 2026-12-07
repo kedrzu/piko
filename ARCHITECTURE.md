@@ -139,6 +139,9 @@ The Vue packages are not emitted: `ui` exports its sources and is type-checked b
   `packages/e2e`, `packages/desktop/src-tauri`, `scripts`, `.claude`).
 - **Git:** one task, one worktree, one branch, one squash-merged pull request with a Conventional Commits title
   (`git-workflow` skill). A commit moving the gitlink moves the nzyme pin.
+- **Package updates:** weekly, Tuesdays 09:00 (Europe/Warsaw), a Paseo schedule runs `/dev:update-packages` in a fresh
+  worktree and lands its own pull request once CI is green; `.claude/schedules/update-packages.md` holds what the
+  repo adds around the skill. The schedule is created per machine, in its Paseo daemon.
 - **Agents:** `CLAUDE.md`, the shared settings in `.claude/settings.json` and the skills under `.claude/skills/`: `verify`
   and `git-workflow` for the dev pipeline, and one skill per area (`code-conventions`, `ioc`, `logging`, `testing`,
   `ui`, `composables`, `forms`, `translations`, `design`) holding what is true here and inlining nzyme's practice
