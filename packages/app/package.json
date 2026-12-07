@@ -15,7 +15,7 @@
         "typecheck": "nuxi typecheck"
     },
     "dependencies": {
-        "@lucide/vue": "1.72.0",
+        "@lucide/vue": "1.88.0",
         "@nzyme/fetch-utils": "workspace:*",
         "@nzyme/i18n": "workspace:*",
         "@nzyme/i18n-core": "workspace:*",
@@ -33,7 +33,7 @@
         "@tauri-apps/api": "2.12.4",
         "@tauri-apps/plugin-opener": "2.7.3",
         "nuxt": "4.4.8",
-        "reka-ui": "2.10.5",
+        "reka-ui": "2.12.0",
         "vue": "3.5.45",
         "vue-router": "^5.4.0"
     },
