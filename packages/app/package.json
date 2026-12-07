@@ -40,7 +40,7 @@
     "devDependencies": {
         "@nzyme/nuxt-tools": "workspace:*",
         "@nzyme/project-utils": "workspace:*",
-        "sass": "1.108.1",
+        "sass": "1.108.2",
         "typescript": "6.0.3",
         "vite": "7.3.7",
         "vue-tsc": "^3.3.13"
