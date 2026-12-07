@@ -30,7 +30,7 @@
         "@nzyme/vue-utils": "workspace:*",
         "@piko/common": "workspace:*",
         "@piko/ui": "workspace:*",
-        "@tauri-apps/api": "2.12.4",
+        "@tauri-apps/api": "2.13.0",
         "@tauri-apps/plugin-opener": "2.7.3",
         "nuxt": "4.4.8",
         "reka-ui": "2.12.0",
