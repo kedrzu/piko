@@ -144,7 +144,7 @@ The Vue packages are not emitted: `ui` exports its sources and is type-checked b
   repo adds around the skill. The schedule is created per machine, in its Paseo daemon.
 - **Agents:** `CLAUDE.md`, the shared settings in `.claude/settings.json` and the skills under `.claude/skills/`: `verify`
   and `git-workflow` for the dev pipeline, and one skill per area (`code-conventions`, `ioc`, `logging`, `testing`,
-  `ui`, `composables`, `forms`, `translations`, `design`) holding what is true here and inlining nzyme's practice
+  `ui`, `composables`, `forms`, `translations`, `ui-design`) holding what is true here and inlining nzyme's practice
   document for it from `nzyme/docs/practice/`. `.claude/skills/nzyme` links nzyme's `architecture` skill at the pinned
   commit.
 

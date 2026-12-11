@@ -23,7 +23,7 @@ description: >-
 
 - Components live in `packages/ui`, apart from the app: the phone companion will reuse them (`ARCHITECTURE.md`,
   "Decisions").
-- Screens are drawn in `piko.pen` first (`design` skill); tokens follow its variables.
+- Screens are drawn in `piko.pen` first (`ui-design` skill); tokens follow its variables.
 
 Links in the document below are relative to `nzyme/docs/practice/`; package READMEs are `nzyme/packages/<pkg>/README.md`.
 
