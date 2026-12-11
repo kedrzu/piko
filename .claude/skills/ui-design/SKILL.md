@@ -1,5 +1,5 @@
 ---
-name: design
+name: ui-design
 description: >-
     Designing piko's screens in Pen — the piko.pen file, its frames, screen names, palettes and design
     briefs. Use before changing piko.pen, writing a design brief or building a screen from the design.
