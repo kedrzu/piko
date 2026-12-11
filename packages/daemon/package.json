@@ -28,15 +28,15 @@
         "@nzyme/rpc": "workspace:*",
         "@nzyme/stealth-browser": "workspace:*",
         "@nzyme/utils": "workspace:*",
-        "@openuidev/lang-core": "1.1.1",
+        "@openuidev/lang-core": "1.3.0",
         "@piko/common": "workspace:*",
         "@piko/opencode": "workspace:*",
-        "rrule-temporal": "2.2.9"
+        "rrule-temporal": "2.3.1"
     },
     "devDependencies": {
         "@nzyme/ioc-testing": "workspace:*",
         "@nzyme/tsconfig": "workspace:*",
-        "playwright": "1.64.1"
+        "playwright": "1.65.2"
     },
     "nx": {
         "targets": {
