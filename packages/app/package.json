@@ -15,7 +15,7 @@
         "typecheck": "nuxi typecheck"
     },
     "dependencies": {
-        "@lucide/vue": "1.72.0",
+        "@lucide/vue": "1.88.0",
         "@nzyme/fetch-utils": "workspace:*",
         "@nzyme/i18n": "workspace:*",
         "@nzyme/i18n-core": "workspace:*",
@@ -30,17 +30,17 @@
         "@nzyme/vue-utils": "workspace:*",
         "@piko/common": "workspace:*",
         "@piko/ui": "workspace:*",
-        "@tauri-apps/api": "2.12.4",
+        "@tauri-apps/api": "2.13.0",
         "@tauri-apps/plugin-opener": "2.7.3",
         "nuxt": "4.4.8",
-        "reka-ui": "2.10.5",
-        "vue": "3.5.45",
-        "vue-router": "^5.4.0"
+        "reka-ui": "2.12.0",
+        "vue": "3.5.47",
+        "vue-router": "^5.6.1"
     },
     "devDependencies": {
         "@nzyme/nuxt-tools": "workspace:*",
         "@nzyme/project-utils": "workspace:*",
-        "sass": "1.108.1",
+        "sass": "1.108.2",
         "typescript": "6.0.3",
         "vite": "7.3.7",
         "vue-tsc": "^3.3.13"
